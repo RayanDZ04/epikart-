@@ -1,0 +1,10 @@
+[package]
+name = "epikart-graphic"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bevy = { version = "0.13", default-features = true, features = ["jpeg"] }
+
+# Astuce Linux: si tu as un souci audio (ALSA/PipeWire), tu peux désactiver l'audio Bevy,
+# mais je laisse le défaut pour rester minimal.

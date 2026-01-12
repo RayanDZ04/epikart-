@@ -1,0 +1,4 @@
+# Optionnel, mais pratique : s'assure que le working directory est bien `Graphic/`
+# quand tu lances depuis l'IDE, pour que Bevy trouve le dossier `assets/`.
+[env]
+BEVY_ASSET_ROOT = { value = ".", force = true }

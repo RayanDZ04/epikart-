@@ -70,7 +70,7 @@ fn main() -> Result<()> {
                     println!("Player {} disconnected: {}", client_id, reason);
                     players.remove(&client_id);
                     
-                     let message = bincode::serialize(&ServerMessage::PlayerDisconnected { id: client_id })?;
+                    let message = bincode::serialize(&ServerMessage::PlayerDisconnected { id: client_id })?;
                     server.broadcast_message(shared::GameChannel::Reliable.id(), message);
                 }
             }
